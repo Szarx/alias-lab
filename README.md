@@ -1,8 +1,10 @@
 # Alias Lab
 
+**[Launch the interactive lab ↗](https://szarx.github.io/alias-lab/)** · [Classroom exercises](LESSON.md) · [Verified retrieval log](evidence/replay.txt)
+
 **Which measurement should an agent ask for next?** A peak at 3 Hz from a 10 Hz clock and another at 5 Hz from a 12 Hz clock leave two possible source tones below 25 Hz. A reviewer can explore the ambiguity in a browser, retrieve the reasoning from a pinned Knolo pack and independently recompute the answer.
 
-**Try it offline** · [Download the project](https://github.com/Szarx/alias-lab/archive/refs/heads/main.zip), unzip and open `docs/index.html`. No server, packages or data uploads. English and 中文. [Three lab exercises with solutions](LESSON.md) · [All five verify / cite outputs](evidence/replay.txt)
+**Try it offline** · [Download the project](https://github.com/Szarx/alias-lab/archive/refs/heads/main.zip), unzip and open `docs/index.html`. No server, packages or data uploads. English and 中文.
 
 ## A one-minute experiment
 
