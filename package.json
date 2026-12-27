@@ -1,0 +1,19 @@
+{
+  "name": "alias-lab",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test test/math.test.mjs && node replay.mjs test",
+    "replay": "node replay.mjs replay",
+    "record": "node replay.mjs record"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  },
+  "license": "Apache-2.0"
+}

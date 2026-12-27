@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alias Lab · Sampling experiments</title>
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<header><div class="bar wrap">
+  <div class="brand"><svg viewBox="0 0 38 38" width="35" height="35" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#103d42"/><path d="M4 22Q9 3 14 19T24 19T34 16" fill="none" stroke="#63f4c1" stroke-width="2.5"/><circle cx="14" cy="19" r="3" fill="#ffd37b"/><circle cx="24" cy="19" r="3" fill="#ffd37b"/></svg>Alias Lab</div>
+  <span class="meta" data-i="subtitle"></span>
+  <button id="lang" type="button"></button>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div class="eyebrow" data-i="kicker"></div>
+    <h1 data-i="title"></h1>
+    <p data-i="lead"></p>
+  </section>
+  <section class="scope" aria-labelledby="scopeTitle">
+    <div class="top"><div><span class="mono" id="scopeTitle" data-i="sample"></span>
+      <div id="rates" class="buttons"></div></div>
+      <div class="legend"><span>7 Hz</span><span>17 Hz</span></div></div>
+    <svg id="trace" role="img" width="100%" height="205"></svg>
+    <div class="readout"><strong id="verdict"></strong><span id="why"></span></div>
+  </section>
+  <h2 data-i="analyse"></h2>
+  <div class="buttons" id="examples"></div>
+  <div class="layout">
+    <section class="panel">
+      <h3 data-i="measure"></h3>
+      <div class="row headings"><span data-i="speed"></span><span data-i="peak"></span><span data-i="error"></span></div>
+      <div id="rows"></div>
+      <button class="add" id="add" data-i="add"></button>
+      <label class="ceiling"><span data-i="max"></span><input id="max" value="25" inputmode="decimal" autocomplete="off"></label>
+      <p class="hint" data-i="limits"></p>
+    </section>
+    <section class="panel">
+      <h3 data-i="result"></h3>
+      <div role="status" id="summary"></div>
+      <div id="valid">
+        <div id="bands"></div>
+        <details class="steps"><summary data-i="work"></summary><ol id="steps"></ol></details>
+        <div id="next">
+          <h3 data-i="plan"></h3>
+          <div class="pair">
+            <label><span data-i="speed"></span><input id="trial" inputmode="decimal" value="13" autocomplete="off"></label>
+            <label><span data-i="error"></span><input id="tolerance" inputmode="decimal" value="0" autocomplete="off"></label>
+          </div>
+          <div id="notice" role="status"></div>
+          <div id="forecast">
+            <div class="scroll">
+              <table><thead><tr><th data-i="source"></th><th data-i="folded"></th><th data-i="reading"></th></tr></thead>
+              <tbody id="projection"></tbody></table>
+            </div>
+            <div id="advice"><p id="tip"></p><button id="use"></button></div>
+            <div id="capture">
+              <label><span data-i="newPeak"></span><input id="newPeak" inputmode="decimal" autocomplete="off"></label>
+              <button id="apply" data-i="apply"></button>
+            </div>
+            <div class="warn" role="alert" id="invalidPeak"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section class="method"><h3 data-i="method"></h3>
+    <code>r = f mod s &nbsp; · &nbsp; a = min(r, s − r)</code>
+    <p data-i="model"></p><p data-i="metric"></p><p data-i="caveat"></p>
+  </section>
+  <footer><b>Alias Lab</b><span data-i="footer"></span><span>Apache-2.0</span></footer>
+</main>
+<script src="alias.js"></script>
+<script src="lab.js"></script>
+</body>
+</html>
